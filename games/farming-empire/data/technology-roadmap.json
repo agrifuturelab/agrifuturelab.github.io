@@ -1,0 +1,99 @@
+{
+  "version": "1.0-design",
+  "technologies": [
+    [
+      "Soil testing",
+      "माती परीक्षण"
+    ],
+    [
+      "Drip irrigation",
+      "ठिबक सिंचन"
+    ],
+    [
+      "Moisture sensors",
+      "आर्द्रता सेन्सर"
+    ],
+    [
+      "Crop rotation",
+      "पीक फेरपालट"
+    ],
+    [
+      "Solar pump",
+      "सौर पंप"
+    ],
+    [
+      "Fertigation",
+      "फर्टिगेशन"
+    ],
+    [
+      "Mulching",
+      "आच्छादन"
+    ],
+    [
+      "Integrated pest management",
+      "एकात्मिक कीड व्यवस्थापन"
+    ],
+    [
+      "Zero tillage",
+      "शून्य मशागत"
+    ],
+    [
+      "Laser leveling",
+      "लेझर जमीन सपाटीकरण"
+    ],
+    [
+      "Weather station",
+      "हवामान केंद्र"
+    ],
+    [
+      "NDVI mapping",
+      "NDVI नकाशे"
+    ],
+    [
+      "Drone scouting",
+      "ड्रोन निरीक्षण"
+    ],
+    [
+      "GPS guidance",
+      "GPS मार्गदर्शन"
+    ],
+    [
+      "Variable rate application",
+      "चल दर निविष्ठा वापर"
+    ],
+    [
+      "Greenhouse",
+      "हरितगृह"
+    ],
+    [
+      "Hydroponics",
+      "हायड्रोपोनिक्स"
+    ],
+    [
+      "Cold storage",
+      "शीतगृह"
+    ],
+    [
+      "Agrivoltaics",
+      "कृषी सौरऊर्जा"
+    ],
+    [
+      "Machinery cooperative",
+      "सामूहिक यंत्रसामग्री"
+    ]
+  ],
+  "designRules": [
+    "No guaranteed yield or profit benefits",
+    "Model upfront and recurring costs",
+    "Separate illustrative simulation parameters from sourced agronomic facts",
+    "Prioritize affordability for small farms",
+    "Keep all game files isolated"
+  ],
+  "modes": [
+    "Career",
+    "Research",
+    "Challenge",
+    "Sandbox"
+  ],
+  "status": "Design inventory; not implemented gameplay"
+}
